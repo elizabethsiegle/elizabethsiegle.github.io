@@ -355,6 +355,56 @@ button:focus-visible, a:focus-visible {
 	top:1%;
 }
 
+/* Favorite quotes */
+.surprise h2 {
+  color: inherit;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  margin: 2rem 0 0.25rem;
+  text-shadow: none;
+  text-wrap: balance;
+}
+
+.surprise figure {
+  position: relative;
+  padding: 1.25rem 0 1.25rem 2rem;
+  break-inside: avoid;
+}
+
+.surprise figure + figure {
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.surprise blockquote {
+  font: 1.125rem/1.5 Georgia, serif;
+  text-wrap: pretty;
+}
+
+.surprise blockquote::before {
+  content: "“" / "";
+  position: absolute;
+  left: 0;
+  color: #db7093;
+  font: bold 2.75rem/1 Georgia, serif;
+}
+
+.surprise figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: color-mix(in srgb, currentColor 78%, transparent);
+}
+
+.surprise figcaption::before {
+  content: "— " / "";
+}
+
+.surprise a {
+  border: 0;
+  text-underline-offset: 0.2em;
+}
+
 /* dark mode */
 body.dark-theme {
   color: #eee;
