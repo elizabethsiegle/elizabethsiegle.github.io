@@ -4,7 +4,7 @@ A description of this package.
 
 ## SF voter guides
 
-`/sf-voter-guides/` hosts the full voter-guide comparison, including ballot filters, guide comparisons, matching, and cited sources. The homepage and voter guide link to the site's public pages.
+`/sf-voter-guides/` hosts the full voter-guide comparison, including ballot filters, guide comparisons, matching, and cited sources. Rebuilding it leaves the homepage unchanged.
 
 Rebuild it from the sibling app checkout:
 
